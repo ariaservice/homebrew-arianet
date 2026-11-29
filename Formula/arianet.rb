@@ -5,13 +5,13 @@
 class Arianet < Formula
   desc "Command-line client for the Ariaservice cloud API"
   homepage "https://github.com/ariaservice/arianet-cli"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.9.0/arianet_0.9.0_darwin_amd64.tar.gz"
-      sha256 "7d1a55cf276ddbaac15ac1ad98889d078c1813e91b9d63f4047cb1e4e99d32a6"
+      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.10.0/arianet_0.10.0_darwin_amd64.tar.gz"
+      sha256 "87b3db4eba2e062b23d1bcd56fd2d75dcd111618a6c15fb9bed2c0cb5e78a30a"
 
       define_method(:install) do
         bin.install "arianet"
@@ -21,8 +21,8 @@ class Arianet < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.9.0/arianet_0.9.0_darwin_arm64.tar.gz"
-      sha256 "2aa2330f7bc53210b03ded85d383e3608dacf121637a64e393cdefca28066ab5"
+      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.10.0/arianet_0.10.0_darwin_arm64.tar.gz"
+      sha256 "9c75096b436a0c191e6d28314740255c5a72266f8b18f699afb2fa3e19997f93"
 
       define_method(:install) do
         bin.install "arianet"
@@ -35,8 +35,8 @@ class Arianet < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.9.0/arianet_0.9.0_linux_amd64.tar.gz"
-      sha256 "91e297b1da9d989e1e1bbcd2693ffaa0cce5b2e323de34885819272ac3e21852"
+      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.10.0/arianet_0.10.0_linux_amd64.tar.gz"
+      sha256 "d3e2bf475e3991cc516c08ab9cbb57f9bb033960b3eeee0214618ea79f8e97e9"
       define_method(:install) do
         bin.install "arianet"
         bash_completion.install "completions/arianet.bash" => "arianet"
@@ -45,8 +45,8 @@ class Arianet < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.9.0/arianet_0.9.0_linux_arm64.tar.gz"
-      sha256 "74755a36722d8f3832c6b54b8def4f36dcbe23907fdf11cf3427eacf6165fecb"
+      url "https://github.com/ariaservice/arianet-cli/releases/download/v0.10.0/arianet_0.10.0_linux_arm64.tar.gz"
+      sha256 "8f551ce6032f7eabfe89796465c5ddcfeb61ca415308bd0b4912fad42c1912f7"
       define_method(:install) do
         bin.install "arianet"
         bash_completion.install "completions/arianet.bash" => "arianet"
